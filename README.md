@@ -8,18 +8,17 @@
   <img alig src="https://github-profile-trophy.vercel.app/?username=vkhypado-dev&theme=onedark&column=-1" />
 </p>
 
-[![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=vkhypado-dev&theme=github-dark-dimmed&custom_title=vkhypado-dev%20Activity%20Graph&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ```yaml
-nome: Frederico Ferreira
-Localização: Rio Grande Do Sul, Brazil
-Emprego: Desenvolvedor em microempresa
-Educação: ["Complete high school"]
-Companias: Alpha and Atlas
-experiências passadas:
-  - ["Tecnologia de inovações", "Javascript", "Go", "Java"]
-currently_learning: ["Typescript", "Javascript", "LUA"]
-hobbies: ["Volei-ball", "Futebol", "Jogos"]
+name: Frederico Ferreira
+location: Rio Grande Do Sul, Brazil
+job: Desenvolvedor em microempresa
+School: ["Completed high school"]
+companies: Verity Community
+last experiences:
+  - ["Innovation Technology", "Javascript", "Go"]
+currently_learning: ["Typescript", "Java", "LUA"]
+hobbies: ["Games", "Progaming"]
 ```
 
 

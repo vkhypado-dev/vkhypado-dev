@@ -13,7 +13,7 @@
 name: Frederico Ferreira
 location: Rio Grande Do Sul, Brazil
 job: Developer in a micro-enterprise
-School: ["Completed high school"]
+school: ["Completed high school"]
 companies: Verity Community
 last experiences:
   - ["Innovation Technology", "Javascript", "Go"]

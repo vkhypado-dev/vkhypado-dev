@@ -12,7 +12,7 @@
 ```yaml
 name: Frederico Ferreira
 location: Rio Grande Do Sul, Brazil
-job: Desenvolvedor em microempresa
+job: Developer in a micro-enterprise
 School: ["Completed high school"]
 companies: Verity Community
 last experiences:
